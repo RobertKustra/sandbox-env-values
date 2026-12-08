@@ -15,3 +15,5 @@ env:
     Auth__Authority: https://fancy3dbay-auth.dev.local/realms/fancy3dbay
     Auth__MetadataAddress: http://sandbox-fancy3dbay-keycloak:8080/realms/fancy3dbay/.well-known/openid-configuration
     Auth__RequireHttpsMetadata: "false"
+    # Swagger UI at /api/swagger; leave unset in prod.
+    ApiDocs__Enabled: "true"
