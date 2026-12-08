@@ -30,3 +30,7 @@ Flux image automation is enabled only for `dev` and `prod` overlays.
 - `overlays/dev/` follows the `flux-system:sandbox-ai-consumer-dev` image policy.
 - `overlays/prod/` follows the `flux-system:sandbox-ai-consumer-prod` image policy.
 - `overlays/test/` is managed manually and does not participate in image automation.
+
+## Fancy3DBay
+
+`fancy3dbay/dev/` holds the Helm values of the Fancy3DBay charts for the `dev` namespace, one file per chart (`api-values.yaml`, `web-values.yaml`, `keycloak-values.yaml`). Its `kustomization.yaml` turns each file into the ConfigMap `sandbox-fancy3dbay-<app>-values`, which the HelmReleases in `sandbox-cluster-config` read. The folder is independent of `base/` and `overlays/` and creates no Namespace. Add a sibling folder (`test`, `perf`, `prod`) per environment when one is needed.

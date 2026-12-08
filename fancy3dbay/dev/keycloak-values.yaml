@@ -1,0 +1,9 @@
+image:
+  pullSecrets:
+    - name: ghcr-pull-secret
+
+hostname: https://fancy3dbay-auth.dev.local
+webUrl: https://fancy3dbay.dev.local
+
+database:
+  secretName: fancy3dbay-postgres-pguser-keycloak

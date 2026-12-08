@@ -1,0 +1,6 @@
+image:
+  pullSecrets:
+    - name: ghcr-pull-secret
+
+oidc:
+  authority: https://fancy3dbay-auth.dev.local/realms/fancy3dbay

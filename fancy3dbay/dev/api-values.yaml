@@ -1,0 +1,17 @@
+image:
+  pullSecrets:
+    - name: ghcr-pull-secret
+
+database:
+  secretName: fancy3dbay-postgres-pguser-fancy3dbay
+
+persistence:
+  size: 1Gi
+  storageClass: csi-hostpath-sc
+
+env:
+  config:
+    # The token issuer is the public Keycloak address; keys are fetched through the service address.
+    Auth__Authority: https://fancy3dbay-auth.dev.local/realms/fancy3dbay
+    Auth__MetadataAddress: http://sandbox-fancy3dbay-keycloak:8080/realms/fancy3dbay/.well-known/openid-configuration
+    Auth__RequireHttpsMetadata: "false"
