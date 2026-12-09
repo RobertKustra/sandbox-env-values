@@ -1,0 +1,14 @@
+image:
+  pullSecrets:
+    - name: ghcr-pull-secret
+
+hostname: https://fancy3dbay-qa-auth.dev.local
+webUrl: https://fancy3dbay-qa.dev.local
+
+database:
+  secretName: fancy3dbay-postgres-pguser-keycloak
+
+env:
+  # Holds OPERATOR_EMAIL and OPERATOR_PASSWORD for the operator the realm creates on its first import.
+  secretRefs:
+    - name: fancy3dbay-operator
